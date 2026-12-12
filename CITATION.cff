@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "option-order"
+authors:
+  - name: "manuelpaulo"
+repository-code: "https://github.com/manuelpaulo/option-order"
+license: MIT
+preferred-citation:
+  type: article
+  title: "One Bias Score, Two Factors: How Mitigations Affect Option Bias in Multiple-Choice Evaluation"
+  authors:
+    - family-names: Ok
+      given-names: Hyunjong
+    - family-names: Park
+      given-names: Minjae
+    - family-names: Lee
+      given-names: Jaeho
+  journal: "arXiv preprint arXiv:2610.20993"
+  year: 2026
+  url: "https://arxiv.org/abs/2610.20993"

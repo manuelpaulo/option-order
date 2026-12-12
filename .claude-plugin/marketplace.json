@@ -1,0 +1,14 @@
+{
+  "name": "option-order",
+  "owner": {
+    "name": "manuelpaulo"
+  },
+  "description": "Option-order bias in multiple-choice evals (arXiv:2610.20993).",
+  "plugins": [
+    {
+      "name": "option-order",
+      "source": "./",
+      "description": "Flip rate x positional skew."
+    }
+  ]
+}

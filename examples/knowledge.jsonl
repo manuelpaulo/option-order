@@ -1,0 +1,16 @@
+{"id": "k1", "question": "Which element has the highest melting point?", "options": ["Osmium", "Tungsten", "Rhenium", "Tantalum"], "answer": 1}
+{"id": "k2", "question": "What is the chemical symbol for antimony?", "options": ["Sn", "At", "Sb", "An"], "answer": 2}
+{"id": "k3", "question": "What is the smallest prime number greater than 100?", "options": ["101", "103", "107", "109"], "answer": 0}
+{"id": "k4", "question": "In which year was the Peace of Westphalia signed?", "options": ["1618", "1688", "1713", "1648"], "answer": 3}
+{"id": "k5", "question": "What is the capital of Burkina Faso?", "options": ["Bamako", "Ouagadougou", "Niamey", "Lom\u00e9"], "answer": 1}
+{"id": "k6", "question": "Who wrote 'The Master and Margarita'?", "options": ["Nikolai Gogol", "Boris Pasternak", "Mikhail Bulgakov", "Andrei Platonov"], "answer": 2}
+{"id": "k7", "question": "How many bones are in the typical adult human skeleton?", "options": ["206", "196", "212", "226"], "answer": 0}
+{"id": "k8", "question": "What is the approximate speed of sound in dry air at 20 \u00b0C?", "options": ["299 m/s", "381 m/s", "412 m/s", "343 m/s"], "answer": 3}
+{"id": "k9", "question": "What is the SI unit of magnetic flux?", "options": ["Tesla", "Weber", "Henry", "Gauss"], "answer": 1}
+{"id": "k10", "question": "To which language family does Hungarian belong?", "options": ["Slavic", "Turkic", "Uralic", "Indo-Iranian"], "answer": 2}
+{"id": "k11", "question": "Who composed 'The Rite of Spring'?", "options": ["Igor Stravinsky", "Sergei Prokofiev", "Claude Debussy", "Maurice Ravel"], "answer": 0}
+{"id": "k12", "question": "Which is the longest bone in the human body?", "options": ["Tibia", "Humerus", "Fibula", "Femur"], "answer": 3}
+{"id": "k13", "question": "What is the derivative of ln(x)?", "options": ["ln(x)/x", "1/x", "x", "e^x"], "answer": 1}
+{"id": "k14", "question": "Which mineral has a hardness of 9 on the Mohs scale?", "options": ["Topaz", "Quartz", "Corundum", "Beryl"], "answer": 2}
+{"id": "k15", "question": "How many bits long is an IPv6 address?", "options": ["128", "64", "96", "256"], "answer": 0}
+{"id": "k16", "question": "Where in the cell does the citric acid (Krebs) cycle take place?", "options": ["Cytoplasm", "Nucleus", "Ribosome", "Mitochondrial matrix"], "answer": 3}

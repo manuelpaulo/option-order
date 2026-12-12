@@ -1,0 +1,20 @@
+{
+  "name": "option-order",
+  "version": "0.1.0",
+  "description": "Measure how option order moves multiple-choice answers: flip rate x positional skew = pooled selection-bias SD, over cyclic orderings, for any model command or Claude model. Implements the decomposition of arXiv:2610.20993.",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/option-order",
+  "repository": "https://github.com/manuelpaulo/option-order",
+  "license": "MIT",
+  "keywords": [
+    "llm-evaluation",
+    "multiple-choice",
+    "selection-bias",
+    "position-bias",
+    "agent-skills",
+    "claude-code"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
