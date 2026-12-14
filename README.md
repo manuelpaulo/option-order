@@ -6,6 +6,32 @@
 
 **Shuffle the options and the answer changes. How often, and towards which letter? One bias score, two factors.**
 
+## In plain words
+
+**The problem.** Many AI tests are multiple choice: A, B, C or D. It turns out
+that the order of the options can change the answer. Put the same choices in
+a different order and the model may pick something else.
+
+**Why it matters.** If the order matters, a score from a multiple-choice test
+is partly luck, and surveys or decisions made with AI can lean towards
+whatever happens to be listed in a certain position.
+
+**What this repo does.** It asks each question several times, rotating the
+options so each one appears in every position once. Then it reports two
+simple numbers: how often the answer changes when only the order changes,
+and whether the changed answers drift towards a favourite letter.
+
+**What we saw.** On questions with a clear right answer, Claude Haiku never
+changed its answer. On questions with no right answer, it changed on 69% of
+them, and when it changed it went to option B 45% of the time, the same in
+two separate runs.
+
+**Who it is for.** People who build tests, surveys or rankings that use AI
+with multiple choice. It does not remove the bias; it measures it so you can
+see whether your results depend on the order.
+
+## For developers
+
 *One Bias Score, Two Factors: How Mitigations Affect Option Bias in
 Multiple-Choice Evaluation* (Ok, Park and Lee,
 [arXiv:2610.20993](https://arxiv.org/abs/2610.20993)) asks every item once
